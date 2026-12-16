@@ -5,7 +5,7 @@ import 'package:airlines/src/constants.dart';
 void main() {
   // Initialize airline data collections
   List<Flight> flights = [
-    Flight(
+    Flight(  
       id: AppConstants.flight1Id,
       flightNumber: AppConstants.flight1Number,
       departure: AppConstants.flight1From,
